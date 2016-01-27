@@ -56,6 +56,8 @@ c) Edit adapters.xml and add the following line <br>
 
 <M4Adapter name="Microsoft Excel" alias="EXCEL" id="164" type="app" class="com/ibm/websphere/dtx/m4excel"/> <br>
 
+d) Download Apache POI artifacts from [Apache POI](https://poi.apache.org/download.html) version 3.13. Copy commons-codec-xx.jar, commons-logging-xx.jar, log4j-xx.jar, poi.jar, poi-excelant.jar, poi-ooxml.jar, poi-ooxml-schemas.jar, xmlbeans-2.6.0.jar to <WTX INSTALL DIR> <br>
+
 d) Invoke cleanextenderstudio.bat.
  
 ### Runtime
@@ -65,3 +67,4 @@ b) Edit adapters.xml and add the following line (UNIX, the file is present under
 
 <M4Adapter name="Microsoft Excel" alias="EXCEL" id="164" type="app" class="com/ibm/websphere/dtx/m4excel"/> <br>
 
+c) Download Apache POI artifacts from [Apache POI](https://poi.apache.org/download.html) version 3.13. Copy commons-codec-xx.jar, commons-logging-xx.jar, log4j-xx.jar, poi.jar, poi-excelant.jar, poi-ooxml.jar, poi-ooxml-schemas.jar, xmlbeans-2.6.0.jar to <WTX INSTALL DIR> (UNIX, copy to <WTX INSTALL>/libs folder)  <br>
