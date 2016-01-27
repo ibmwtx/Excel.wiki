@@ -44,3 +44,24 @@ GET RULE : =PARSE(GET("EXCEL", "-W Sheet1 -T", Input)) <br>
 Line : -F testout.xlsx -W Sheet1 <br>
 Command Line with Template : -F testout.xlsx -W Sheet1 -P template.xlsx <br>
 PUT RULE : PUT("EXCEL", "-F testout.xlxs -W Sheet1 -P template.xlxs -T", Input)) <br>
+
+
+## EXCEL Adapter Installation Instructions 
+### Design Studio
+
+a) Drop com.ibm.websphere.dtx.ui.importers.excel_<VRM>.jar, com.ibm.websphere.dtx.ui.importers.excel.nl_<VRM>.jar
+to <WTX INSTALL>\DesignStudio\wtx_eclipse\eclipse\plugins <br>
+b) Drop m4excel.jar in to <WTX INSTALL> <br>
+c) Edit adapters.xml and add the following line <br>
+
+<M4Adapter name="Microsoft Excel" alias="EXCEL" id="164" type="app" class="com/ibm/websphere/dtx/m4excel"/> <br>
+
+d) Invoke cleanextenderstudio.bat.
+ 
+### Runtime
+
+a) Drop m4excel.jar in to <WTX INSTALL> on windows and to <WTX INSTALL>/libs on UNIX <br>
+b) Edit adapters.xml and add the following line (UNIX, the file is present under config folder) <br>
+
+<M4Adapter name="Microsoft Excel" alias="EXCEL" id="164" type="app" class="com/ibm/websphere/dtx/m4excel"/> <br>
+
